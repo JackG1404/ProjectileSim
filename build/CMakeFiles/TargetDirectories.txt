@@ -1,0 +1,3 @@
+C:/Users/jackg/Documents/School Work/Programming/ProjectileSim/build/CMakeFiles/ProjectileSim.dir
+C:/Users/jackg/Documents/School Work/Programming/ProjectileSim/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/jackg/Documents/School Work/Programming/ProjectileSim/build/CMakeFiles/ZERO_CHECK.dir
